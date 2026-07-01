@@ -1,0 +1,158 @@
+canonical_identifier: bkk:krp/KR6e0089/T/v1
+canonical_location: https://kanripo.org/bkk/KR6e0089/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經義海百門
+  identifiers:
+    krp: KR6e0089
+    cbeta: T45n1875
+    cbeta_old_id: T45n1875
+    authorityid: CA0001433
+    json_key: T1875
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1875.xml
+    old_id: T45n1875
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0089_000-T.yaml, hash: 'sha256:9afdec2e50da52fb72954d85a98890fa9e152f335deae03e76e2cdf1b0cff8f2'}
+  - {seq: 1, filename: KR6e0089_001-T.yaml, hash: 'sha256:9e849ab1eeca07fc7069453c0fc3aaaf97b3ee7712ec2898ed2c8a046ef5d15c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0089_000-T.markers.yaml, hash: 'sha256:baa05e2e4c0b690b5562444bde76b662db2ef39d55710ca476ea9f0a50643f75'}
+  - {seq: 1, role: markers, filename: assets/KR6e0089_001-T.markers.yaml, hash: 'sha256:420d4a6a40625146712c9c55cd65eab43243a748c7c2868527a454a36362df69'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12977
+  label: 華嚴經義海百門并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 華嚴經義海百門序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-2
+    span:
+    - body
+    - 321
+    - 321
+  label: 1 緣生會寂門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-3
+    span:
+    - body
+    - 1807
+    - 1807
+  label: 2 實際斂跡門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-4
+    span:
+    - body
+    - 2950
+    - 2950
+  label: 3 種智普耀門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-5
+    span:
+    - body
+    - 4242
+    - 4242
+  label: 4 鎔融任運門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-6
+    span:
+    - body
+    - 5542
+    - 5542
+  label: 5 體用顯露門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-7
+    span:
+    - body
+    - 6646
+    - 6646
+  label: 6 差別顯現門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-8
+    span:
+    - body
+    - 7988
+    - 7988
+  label: 7 修學嚴成門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-9
+    span:
+    - body
+    - 9135
+    - 9135
+  label: 8 對治獲益門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-10
+    span:
+    - body
+    - 10234
+    - 10234
+  label: 9 體用開合門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-11
+    span:
+    - body
+    - 11281
+    - 11281
+  label: 10 決擇成就門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0089_T_001-mulu-12
+    span:
+    - body
+    - 12711
+    - 12711
+  label: 詳校題辭
+  type: mulu
+  level: 1
+hash: sha256:17a9a7b7df8d3e648523ef0ac90b493d3df58e4442a7565e3d48e7b0b87e38a7
