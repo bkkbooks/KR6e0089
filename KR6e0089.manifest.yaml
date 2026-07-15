@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0089/v1
 canonical_location: https://kanripo.org/bkk/KR6e0089/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴經義海百門
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0089_000.yaml, hash: 'sha256:9afdec2e50da52fb72954d85a98890fa9e152f335deae03e76e2cdf1b0cff8f2'}
-  - {seq: 1, filename: KR6e0089_001.yaml, hash: 'sha256:9e849ab1eeca07fc7069453c0fc3aaaf97b3ee7712ec2898ed2c8a046ef5d15c'}
+  - {seq: 1, filename: KR6e0089_001.yaml, hash: 'sha256:80f239d71f9d271c2518eff986fb15002586d98684a36af8cb9525176f520201'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0089_000.markers.yaml, hash: 'sha256:d21cde129c1a40f91efe07deba2e3f1fe4f5fe57e40d2259f9c8370d45622f4b'}
-  - {seq: 1, role: markers, filename: assets/KR6e0089_001.markers.yaml, hash: 'sha256:a4f4238e7235778c1b78b3f563ad5615870e22a76371020a5947118f1bc20454'}
+  - {seq: 1, role: markers, filename: assets/KR6e0089_001.markers.yaml, hash: 'sha256:2e5d896247f36912d1c09cefa28e666b20434b52fa73b8eaa7e788325953c8bf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -160,4 +160,7 @@ table_of_contents:
   label: 詳校題辭
   type: mulu
   level: 1
-hash: sha256:10579d14ed0bcf03fce3202c05379c1894f806cd73564b35d6fdf27d56db9cee
+hash: sha256:13d391bfe3b93a9b4618e7450173becfd07ae2c9852985a9881b7e0d7a38159a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
